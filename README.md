@@ -1,0 +1,1 @@
+# 2-adet-tam-sayinin-toplami
